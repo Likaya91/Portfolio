@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf7">
+  <meta name="description" content="Редизайн механики стрика для EdTech: задача, UX-решения, сравнение до и после и четыре состояния серии. Кейс UX/UI-дизайнера.">
+  <title>Редизайн механики стрика для EdTech — UX/UI Case Study</title>
+  <link rel="stylesheet" href="edtech.css">
+</head>
+<body class="edtech-body">
+<main class="edtech-page" id="top">
+  <header class="edtech-masthead">
+    <a href="index.html" aria-label="Перейти на главную страницу портфолио">PRODUCT DESIGN</a>
+    <span>CASE STUDY — EDTECH</span>
+  </header>
+  <hr class="edtech-rule">
+
+  <section class="edtech-intro" aria-labelledby="edtech-title">
+    <h1 id="edtech-title">Редизайн механики<br>стрика для EdTech</h1>
+    <p class="edtech-meta">segment: EdTech&nbsp;&nbsp; / &nbsp;platform: web&nbsp;&nbsp; / &nbsp;role: UX/UI designer</p>
+  </section>
+
+  <figure class="edtech-hero">
+    <img src="assets/edtech/hero.png" alt="Новый экран EdTech: дневная цель, индикатор стрика и прогресс серии" width="1272" height="808" fetchpriority="high" decoding="async">
+  </figure>
+
+  <hr class="edtech-rule">
+  <section class="edtech-section edtech-task" aria-labelledby="edtech-task-title">
+    <p class="edtech-section-index">(01) &nbsp;ЗАДАЧА</p>
+    <h2 id="edtech-task-title">Сделать механику стрика понятнее и привлекательнее</h2>
+    <p class="edtech-lead">Переосмыслить взаимодействие со стриком, чтобы ученик понимал текущий прогресс, условия получения и сохранения серии. Сохранить основную логику начисления и проработать ключевые состояния интерфейса.</p>
+  </section>
+
+  <section class="edtech-gallery" aria-labelledby="edtech-before-title">
+    <h2 class="edtech-caption" id="edtech-before-title">до редизайна / исходный интерфейс</h2>
+    <div class="edtech-grid edtech-grid--before">
+      <figure class="edtech-figure"><figcaption>01 / Начало серии</figcaption><img src="assets/edtech/before-start.png" alt="Старый интерфейс стрика: приглашение начать серию" width="400" height="250" loading="lazy" decoding="async"></figure>
+<figure class="edtech-figure"><figcaption>02 / Активная серия</figcaption><img src="assets/edtech/before-active.png" alt="Старый интерфейс стрика: текущая серия и дни выполнения" width="400" height="250" loading="lazy" decoding="async"></figure>
+<figure class="edtech-figure"><figcaption>03 / Календарь</figcaption><img src="assets/edtech/before-calendar.png" alt="Старый интерфейс стрика: календарь активности" width="400" height="250" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <hr class="edtech-rule">
+  <section class="edtech-section edtech-results" aria-labelledby="edtech-results-title">
+    <p class="edtech-section-index">(02) &nbsp;РЕШЕНИЕ</p>
+    <h2 id="edtech-results-title">От абстрактной серии — к понятному действию</h2>
+    <div class="edtech-solution-grid">
+      <article class="edtech-solution"><h3>01 / Навигация</h3><p>Перенесла индикатор серии и уровня к имени ученика, создала tooltip. Объединила управление в горизонтальной панели и унифицировала иконки.</p></article>
+<article class="edtech-solution"><h3>02 / Прогресс</h3><p>Добавила счётчики дней и просмотренных видео, дневную цель, календарь, подсказку о переходе на следующий уровень и кнопку действия.</p></article>
+<article class="edtech-solution"><h3>03 / Мотивация</h3><p>Тултип объясняет уровень, серию и дальнейшие действия. Контекстная кнопка помогает сразу продолжить просмотр.</p></article>
+<article class="edtech-solution"><h3>04 / Пропуск дня</h3><p>При пропуске серия начинается заново, но прогресс уровня сохраняется. Это поддерживает мотивацию без обесценивания достижений.</p></article>
+    </div>
+  </section>
+
+  <section class="edtech-gallery" aria-labelledby="edtech-after-title">
+    <h2 class="edtech-caption" id="edtech-after-title">после редизайна / четыре состояния</h2>
+    <div class="edtech-grid edtech-grid--after">
+      <figure class="edtech-figure"><figcaption>01 / Старт</figcaption><img src="assets/edtech/after-start.png" alt="Новая механика: старт серии, дневная цель 0 из 3 видео" width="608" height="380" loading="lazy" decoding="async"></figure>
+<figure class="edtech-figure"><figcaption>02 / В процессе</figcaption><img src="assets/edtech/after-progress.png" alt="Новая механика: 2 из 3 видео, один шаг до сохранения серии" width="608" height="380" loading="lazy" decoding="async"></figure>
+<figure class="edtech-figure"><figcaption>03 / День засчитан</figcaption><img src="assets/edtech/after-completed.png" alt="Новая механика: дневная цель выполнена, прогресс серии увеличился" width="608" height="380" loading="lazy" decoding="async"></figure>
+<figure class="edtech-figure"><figcaption>04 / Серия завершилась</figcaption><img src="assets/edtech/after-ended.png" alt="Новая механика: серия прервана, предложение начать снова" width="608" height="380" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <section class="edtech-gallery" aria-labelledby="edtech-tooltips-title">
+    <h2 class="edtech-caption" id="edtech-tooltips-title">tooltip / уровень и прогресс</h2>
+    <div class="edtech-grid edtech-grid--tooltips">
+      <figure class="edtech-tooltip"><img src="assets/edtech/tooltip-start.png" alt="Подсказка об уровне и начале серии" width="292" height="251" loading="lazy" decoding="async"></figure>
+<figure class="edtech-tooltip"><img src="assets/edtech/tooltip-progress.png" alt="Подсказка об уровне и активной серии" width="292" height="251" loading="lazy" decoding="async"></figure>
+<figure class="edtech-tooltip"><img src="assets/edtech/tooltip-completed.png" alt="Подсказка о достигнутом уровне и прогрессе" width="292" height="251" loading="lazy" decoding="async"></figure>
+<figure class="edtech-tooltip"><img src="assets/edtech/tooltip-ended.png" alt="Подсказка о прогрессе после прерывания серии" width="292" height="251" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <hr class="edtech-rule">
+  <section class="edtech-section edtech-next" aria-labelledby="edtech-next-title">
+    <h2 id="edtech-next-title">Дальнейшее развитие</h2>
+    <p>Календарь занятий с переключением день / неделя, звуковое сопровождение и анимация при изменении уровня, более активное использование маскота.</p>
+  </section>
+
+  <footer class="edtech-footer">
+    <span>UX/UI DESIGN &nbsp;/&nbsp; EDTECH</span>
+    <a href="index.html" aria-label="Вернуться на главную страницу портфолио">← На главную</a>
+  </footer>
+</main>
+</body>
+</html>

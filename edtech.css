@@ -1,0 +1,273 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/maestro/inter-cyrillic-wght-normal.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/maestro/inter-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+:root {
+  color-scheme: light;
+  --edtech-bg: #fafaf7;
+  --edtech-ink: #171a1f;
+  --edtech-muted: #616673;
+  --edtech-blue: #455cd6;
+  --edtech-rule: #d1d4d9;
+  --edtech-shadow: 0 4px 12px 4px rgba(108,140,252,.10);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+.edtech-body {
+  background: var(--edtech-bg);
+  color: var(--edtech-ink);
+  font-family: "Inter", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.edtech-page {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 48px;
+  width: 100%;
+  max-width: 1440px;
+  min-width: 0;
+  margin-inline: auto;
+  padding: 64px clamp(24px,6.944vw,100px) 100px;
+}
+.edtech-page > * { min-width: 0; }
+.edtech-page h1,
+.edtech-page h2,
+.edtech-page h3,
+.edtech-page p,
+.edtech-page figure { margin: 0; }
+.edtech-page a { color: inherit; }
+.edtech-page a:focus-visible {
+  outline: 2px solid var(--edtech-blue);
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+.edtech-masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  width: 100%;
+  color: var(--edtech-muted);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: .005em;
+}
+.edtech-masthead a,
+.edtech-footer a {
+  text-decoration: none;
+  text-underline-offset: .2em;
+}
+.edtech-masthead a:hover,
+.edtech-footer a:hover { color: var(--edtech-blue); text-decoration: underline; }
+.edtech-rule {
+  width: 100%;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  background: var(--edtech-rule);
+}
+.edtech-intro,
+.edtech-section,
+.edtech-gallery,
+.edtech-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+}
+.edtech-intro { gap: 20px; }
+.edtech-intro h1 {
+  font-size: clamp(43px,5.28vw,76px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.036em;
+  overflow-wrap: anywhere;
+}
+.edtech-meta {
+  color: var(--edtech-muted);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.edtech-hero {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: var(--edtech-shadow);
+  aspect-ratio: 1236 / 773;
+}
+.edtech-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.edtech-section { gap: 18px; }
+.edtech-section-index {
+  color: var(--edtech-blue);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.edtech-section > h2 {
+  font-size: clamp(32px,3.055vw,44px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.026em;
+}
+.edtech-task .edtech-lead {
+  max-width: 1120px;
+  font-size: 27px;
+  line-height: 1.25;
+}
+.edtech-gallery { gap: 20px; }
+.edtech-caption {
+  color: var(--edtech-muted);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+.edtech-grid {
+  display: grid;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  align-items: start;
+}
+.edtech-grid--before {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 20px;
+}
+.edtech-grid--after { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.edtech-grid--tooltips { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.edtech-figure { gap: 12px; }
+.edtech-figure figcaption {
+  color: var(--edtech-muted);
+  font-size: 18px;
+  line-height: 1.25;
+}
+.edtech-figure img,
+.edtech-tooltip img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  object-fit: cover;
+  background: #f0f3f9;
+  box-shadow: var(--edtech-shadow);
+}
+.edtech-grid--before .edtech-figure img { aspect-ratio: 400 / 250; border-radius: 4px; }
+.edtech-grid--after .edtech-figure img { aspect-ratio: 608 / 380; border-radius: 10px; }
+.edtech-tooltip { min-width: 0; }
+.edtech-tooltip img { aspect-ratio: 292 / 251; border-radius: 20px; }
+.edtech-results { gap: 20px; }
+.edtech-solution-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 20px 40px;
+  width: 100%;
+}
+.edtech-solution { min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.edtech-solution h3 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.edtech-solution p {
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+.edtech-next { gap: 16px; }
+.edtech-next h2 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.edtech-next p {
+  max-width: 1080px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+.edtech-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: var(--edtech-muted);
+  font-size: 18px;
+  line-height: 1.25;
+}
+@media (max-width: 1150px) and (min-width: 768px) {
+  .edtech-grid--before { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .edtech-grid--tooltips { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .edtech-task .edtech-lead { font-size: clamp(20px,2.4vw,27px); }
+  .edtech-solution p { font-size: clamp(18px,2vw,23px); }
+}
+@media (max-width: 767px) {
+  .edtech-page {
+    gap: 28px;
+    max-width: none;
+    padding: 32px 24px 48px;
+  }
+  .edtech-masthead {
+    gap: 8px 12px;
+    font-size: 14px;
+    letter-spacing: -.01em;
+  }
+  .edtech-intro { gap: 20px; }
+  .edtech-intro h1 {
+    font-size: 36px;
+    line-height: 1.25;
+    letter-spacing: -.03em;
+  }
+  .edtech-meta { font-size: 13px; }
+  .edtech-section { gap: 18px; }
+  .edtech-section-index { font-size: 17px; }
+  .edtech-section > h2 { font-size: 28px; line-height: 1.25; }
+  .edtech-task .edtech-lead { font-size: 17px; }
+  .edtech-caption, .edtech-figure figcaption { font-size: 13px; }
+  .edtech-grid--before,
+  .edtech-grid--after,
+  .edtech-grid--tooltips {
+    grid-template-columns: minmax(0,1fr);
+    gap: 20px;
+  }
+  .edtech-grid--before .edtech-figure img { border-radius: 20px; }
+  .edtech-figure { gap: 12px; }
+  .edtech-gallery { gap: 20px; }
+  .edtech-solution-grid { grid-template-columns: minmax(0,1fr); gap: 20px; }
+  .edtech-solution h3, .edtech-solution p { font-size: 17px; }
+  .edtech-solution { gap: 12px; }
+  .edtech-next h2 { font-size: 24px; }
+  .edtech-next p { font-size: 17px; }
+  .edtech-footer { font-size: 13px; }
+}
+@media (max-width: 359px) {
+  .edtech-page { padding-inline: 16px; }
+  .edtech-intro h1 { font-size: 32px; }
+  .edtech-masthead { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

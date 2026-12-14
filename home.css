@@ -386,3 +386,16 @@ a { color: inherit; }
   .psychologist-card .case-picture { --image-left: -5%; --image-width: 108.32%; }
   .case-label { font: 400 14px/1.5 Inter, Arial, sans-serif; }
 }
+
+/* EdTech case cover */
+.edtech-card .case-picture {
+  background: #eff2fa;
+}
+.edtech-card .case-picture img {
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
