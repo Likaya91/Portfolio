@@ -21,7 +21,7 @@
   --edtech-muted: #616673;
   --edtech-blue: #455cd6;
   --edtech-rule: #d1d4d9;
-  --edtech-shadow: 0 4px 12px 4px rgba(108,140,252,.10);
+  --edtech-shadow: none;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -41,7 +41,7 @@ body { margin: 0; }
   max-width: 1440px;
   min-width: 0;
   margin-inline: auto;
-  padding: 64px clamp(24px,6.944vw,100px) 100px;
+  padding: 64px clamp(24px, 6.944vw, 100px) 100px;
 }
 .edtech-page > * { min-width: 0; }
 .edtech-page h1,
@@ -68,13 +68,24 @@ body { margin: 0; }
   line-height: 1.25;
   letter-spacing: .005em;
 }
-.edtech-masthead a,
-.edtech-footer a {
-  text-decoration: none;
-  text-underline-offset: .2em;
+.edtech-masthead-left { display:flex; align-items:center; gap:24px; min-width:0; }
+.edtech-back {
+  width:72px;
+  height:34px;
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  flex:0 0 72px;
+  padding:0;
+  border:0;
+  background:none;
+  color:var(--edtech-ink);
+  text-decoration:none;
 }
-.edtech-masthead a:hover,
-.edtech-footer a:hover { color: var(--edtech-blue); text-decoration: underline; }
+.edtech-back svg { display:block; width:36px; height:17px; fill:currentColor; }
+.edtech-back:hover { color:var(--edtech-blue); }
+.edtech-back:focus-visible { outline:2px solid var(--edtech-blue); outline-offset:3px; }
+
 .edtech-rule {
   width: 100%;
   height: 1px;
@@ -110,7 +121,9 @@ body { margin: 0; }
   width: 100%;
   overflow: hidden;
   border-radius: 20px;
-  box-shadow: var(--edtech-shadow);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
   aspect-ratio: 1236 / 773;
 }
 .edtech-hero img {
@@ -118,6 +131,8 @@ body { margin: 0; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  border: 0;
+  outline: 0;
 }
 .edtech-section { gap: 18px; }
 .edtech-section-index {
@@ -171,12 +186,14 @@ body { margin: 0; }
   height: auto;
   min-width: 0;
   object-fit: cover;
-  background: #f0f3f9;
-  box-shadow: var(--edtech-shadow);
+  border: 0;
+  outline: 0;
+  background: transparent;
+  box-shadow: none;
 }
 .edtech-grid--before .edtech-figure img { aspect-ratio: 400 / 250; border-radius: 4px; }
 .edtech-grid--after .edtech-figure img { aspect-ratio: 608 / 380; border-radius: 10px; }
-.edtech-tooltip { min-width: 0; }
+.edtech-tooltip { min-width: 0; margin: 0; }
 .edtech-tooltip img { aspect-ratio: 292 / 251; border-radius: 20px; }
 .edtech-results { gap: 20px; }
 .edtech-solution-grid {
@@ -211,8 +228,8 @@ body { margin: 0; }
 .edtech-footer {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: flex-start;
+  gap: 24px;
   flex-wrap: wrap;
   color: var(--edtech-muted);
   font-size: 18px;
@@ -235,6 +252,10 @@ body { margin: 0; }
     font-size: 14px;
     letter-spacing: -.01em;
   }
+  .edtech-masthead-left { gap: 12px; }
+  .edtech-back { width:40px; height:32px; flex-basis:40px; }
+  .edtech-back svg { width:36px; height:17px; }
+  .edtech-footer { gap: 12px; }
   .edtech-intro { gap: 20px; }
   .edtech-intro h1 {
     font-size: 36px;
